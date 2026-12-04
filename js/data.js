@@ -1113,6 +1113,11 @@ const cadenas = [
                 giro: "AASS"
             },
             {
+                id: "WONG MARINA CITY CENTER",
+                nombre: "Wong Marina City Center",
+                giro: "AASS"
+            },
+            {
                 id: "WONG MAQUINARIAS",
                 nombre: "Wong Maquinarias",
                 giro: "AASS"
