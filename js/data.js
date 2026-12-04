@@ -1048,6 +1048,11 @@ const cadenas = [
         nombre: "Wong",
         sucursales: [
             {
+                id: "WONG ASIA",
+                nombre: "Wong Asia",
+                giro: "AASS"
+            },
+            {
                 id: "WONG ALDABAS",
                 nombre: "Wong Aldabas",
                 giro: "AASS"
